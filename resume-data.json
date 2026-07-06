@@ -1,0 +1,214 @@
+{
+  "name": "Ronak Sharma",
+  "title": "MBA Finance",
+  "role": "Finance & Accounts Intern | MBA Finance Candidate",
+  "location": "Kota, Rajasthan, India",
+  "contact": {
+    "email": "sharmaronak8998@gmail.com",
+    "phone": "+91 8529748441",
+    "linkedin":  "https://www.linkedin.com/in/ronak-sharma-a33263355",
+    "github": "",
+    "personal": "/Ronak_Sharma_Finance.pdf",
+    "address": "Kota, Rajasthan, India"
+  },
+  "summary": [
+    "MBA Finance professional with practical experience in accounting, reconciliation, budgeting support, and MIS reporting.",
+    "Skilled in Tally ERP 9, MS Excel (Advanced), and Power BI with certifications from NISM-SEBI and multiple Udemy finance courses.",
+    "Participated in the Bloomberg Global Trading Challenge 2025, reflecting a strong interest in capital markets and financial decision-making.",
+    "Eager to contribute to organizational growth through data-driven financial analysis, accurate reporting, and process improvement."
+  ],
+  "skills": [
+    {
+      "name": "Tally ERP 9",
+      "category": "Accounting"
+    },
+    {
+      "name": "MS Excel (Advanced)",
+      "category": "Data & Analytics"
+    },
+    {
+      "name": "Power BI",
+      "category": "Data & Analytics"
+    },
+    {
+      "name": "Bloomberg Terminal",
+      "category": "Capital Markets"
+    },
+    {
+      "name": "Financial Reporting",
+      "category": "Core Finance"
+    },
+    {
+      "name": "Reconciliation",
+      "category": "Core Finance"
+    },
+    {
+      "name": "MIS Reporting",
+      "category": "Core Finance"
+    },
+    {
+      "name": "Budgeting & Variance Analysis",
+      "category": "Core Finance"
+    },
+    {
+      "name": "Spreadsheet Modelling",
+      "category": "Finance"
+    },
+    {
+      "name": "Financial Research",
+      "category": "Research"
+    },
+    {
+      "name": "MS Word",
+      "category": "Documentation"
+    },
+    {
+      "name": "MS PowerPoint",
+      "category": "Documentation"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "NISM – SEBI Investor Awareness Program",
+      "code": "NISM-SEBI",
+      "date": "2025"
+    },
+    {
+      "title": "Bloomberg Global Trading Challenge 2025",
+      "code": "Bloomberg",
+      "date": "2025"
+    },
+    {
+      "title": "Udemy – Analytics Problem Solving",
+      "code": "Udemy",
+      "date": "2025"
+    },
+    {
+      "title": "Udemy – Data Storytelling",
+      "code": "Udemy",
+      "date": "2025"
+    },
+    {
+      "title": "Udemy – Spreadsheet Modelling",
+      "code": "Udemy",
+      "date": "2025"
+    },
+    {
+      "title": "Udemy – Excel Success Guide",
+      "code": "Udemy",
+      "date": "2025"
+    },
+    {
+      "title": "SN Institute – Tally ERP 9",
+      "code": "Tally",
+      "date": "2025"
+    },
+    {
+      "title": "Skill Activate – Financial Research",
+      "code": "Research",
+      "date": "2025"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Bloomberg Global Trading Challenge 2025",
+      "description": "Participated in a live trading simulation and global competitive event",
+      "date": "2025"
+    },
+    {
+      "title": "NISM – SEBI Investor Awareness Program",
+      "description": "Completed regulatory awareness training for Indian capital markets",
+      "date": "2025"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Shri Vinayak Stone",
+      "role": "Finance & Accounts Intern",
+      "period": "Jan 2025 – Jun 2025",
+      "startDate": "2025-01",
+      "endDate": "2025-06",
+      "location": "Kota, Rajasthan, India",
+      "highlights": [
+        "Managed the complete accounting cycle including invoices, ledger entries, and financial records using Tally ERP 9, ensuring zero-error monthly closes.",
+        "Prepared and reviewed reconciliation statements and MIS financial reports to support management decision-making.",
+        "Coordinated vendor payments and cash-flow documentation while streamlining approval workflows.",
+        "Identified process inefficiencies and implemented corrective measures to reduce accounting errors.",
+        "Assisted with budgeting support tasks and variance analysis between projected and actual expenditure."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Financial Reporting & Reconciliation Support",
+      "description": "Supported monthly financial reporting and reconciliation activities using Tally and Excel.",
+      "tech": ["Tally ERP 9", "MS Excel", "Power BI"],
+      "highlights": [
+        "Maintained accurate ledger records and financial statements.",
+        "Prepared MIS reports for management review.",
+        "Improved reporting accuracy and supported decision-making."
+      ],
+      "link": "/Ronak_Sharma_Finance.pdf",
+      "github": null
+    },
+    {
+      "name": "Budgeting & Variance Analysis",
+      "description": "Contributed to budgeting support and analysis of actual versus projected expenses.",
+      "tech": ["MS Excel", "Spreadsheet Modelling"],
+      "highlights": [
+        "Assisted in expense analysis and budgeting support.",
+        "Helped identify deviations and improve financial planning workflows.",
+        "Strengthened reporting quality with structured analysis."
+      ],
+      "link": null,
+      "github": null
+    }
+  ],
+  "education": [
+    {
+      "school": "Dr. D. Y. Patil Vidyapeeth, Pune",
+      "degree": "MBA – Finance Management",
+      "field": "Finance",
+      "year": "2025 – 2027",
+      "grade": "Pursuing"
+    },
+    {
+      "school": "University of Kota",
+      "degree": "Bachelor of Commerce (B.Com)",
+      "field": "Commerce",
+      "year": "2022 – 2025",
+      "grade": "Completed"
+    },
+    {
+      "school": "Arihant Public School",
+      "degree": "CBSE Class XII",
+      "field": "Commerce Stream",
+      "year": "2022",
+      "grade": "Completed"
+    },
+    {
+      "school": "Arihant Public School",
+      "degree": "CBSE Class X",
+      "field": "General Studies",
+      "year": "2020",
+      "grade": "Completed"
+    }
+  ],
+  "socialLinks": [
+    {
+      "platform": "Email",
+      "url": "mailto:sharmaronak8998@gmail.com",
+      "icon": "Mail"
+    },
+    {
+      "platform": "Phone",
+      "url": "tel:+918529748441",
+      "icon": "Phone"
+    },
+    {
+      "platform": "Resume",
+      "url": "/Ronak_Sharma_Finance.pdf",
+      "icon": "Globe"
+    }
+  ]
+}
